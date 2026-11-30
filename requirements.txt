@@ -34,7 +34,7 @@ jmespath==1.1.0
     # via
     #   boto3
     #   botocore
-pyarrow==25.0.0
+pyarrow==26.0.1
     # via -r requirements.in
 pydantic==2.14.3
     # via
